@@ -3,6 +3,9 @@
 A prototype for exploring scheduled access to shared equipment or workspace. It makes capacity conflicts visible before stakeholders commit to a schedule, rather than treating total requested time as proof of availability.
 
 ## Try it
+
+**[Open the live interactive demo](https://michael-paris-bourseau.taupenectarine256.chatgpt.site/demos/commercial-space-utilization/)** on Michael's professional portfolio. No sign-in or installation required.
+
 Open `index.html` directly in a browser. Select a resource, adjust its unit capacity, add or remove requests, and review demand and conflicts. The schedule covers one illustrative day, 06:00–18:00. All requests and capacities are fictional.
 
 ## Method
